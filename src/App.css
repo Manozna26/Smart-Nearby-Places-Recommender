@@ -1,0 +1,69 @@
+.container {
+  padding: 20px;
+  font-family: Arial, sans-serif;
+}
+
+h1 {
+  text-align: center;
+}
+
+.controls {
+  display: flex;
+  justify-content: center;
+  gap: 12px;
+  margin: 15px 0;
+  flex-wrap: wrap;
+}
+
+select, button {
+  padding: 10px;
+  border-radius: 8px;
+  border: 1px solid #ddd;
+}
+
+button {
+  cursor: pointer;
+  background: black;
+  color: white;
+}
+
+.layout {
+  display: grid;
+  grid-template-columns: 1.2fr 1fr;
+  gap: 15px;
+  height: 75vh;
+}
+
+.map {
+  border-radius: 12px;
+  overflow: hidden;
+}
+
+.list {
+  overflow-y: auto;
+  padding-right: 10px;
+}
+
+.card {
+  padding: 12px;
+  margin-bottom: 10px;
+  border-radius: 12px;
+  border: 1px solid #eee;
+  box-shadow: 0px 2px 6px rgba(0,0,0,0.08);
+}
+
+.open {
+  color: green;
+  font-weight: bold;
+}
+
+.closed {
+  color: red;
+  font-weight: bold;
+}
+
+.hint {
+  text-align: center;
+  margin-top: 40px;
+  color: gray;
+}
